@@ -1,6 +1,6 @@
 //Erstellen Sie ein neues GitHub-Repository nachname_hotel.
 //
-public class Nachname
+public class Nachname_Hotel
 {
     private String name;
     private int zimmer;
@@ -29,5 +29,14 @@ public class Nachname
     public void setPool(boolean neuPool){
         pool = neuPool;
     }
+    
+    public Nachname_Hotel()
+    {
+        setName("UNKN");
+        setZimmer(0);
+        setPool(false);
+    }
+    
+    
     
 }
